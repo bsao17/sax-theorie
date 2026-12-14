@@ -1,0 +1,87 @@
+name: CI et déploiement GitHub Pages
+
+on:
+  push:
+    branches:
+      - develop
+      - master
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Vérifier le JavaScript
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+
+      - name: Extraire le JavaScript intégré
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class ScriptExtractor(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.inside_script = False
+                  self.scripts = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "script" and not any(name == "src" for name, _ in attrs):
+                      self.inside_script = True
+
+              def handle_endtag(self, tag):
+                  if tag == "script":
+                      self.inside_script = False
+
+              def handle_data(self, data):
+                  if self.inside_script:
+                      self.scripts.append(data)
+
+          parser = ScriptExtractor()
+          parser.feed(Path("index.html").read_text(encoding="utf-8"))
+          if not parser.scripts:
+              raise SystemExit("Aucun script JavaScript intégré trouvé dans index.html")
+          Path("/tmp/sax-theorie-inline.js").write_text("\n".join(parser.scripts), encoding="utf-8")
+          PY
+
+      - name: Vérifier la syntaxe JavaScript
+        run: node --check /tmp/sax-theorie-inline.js
+
+  deploy:
+    name: Publier sur GitHub Pages
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages-${{ github.ref }}
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Préparer les fichiers statiques
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+
+      - name: Déployer le site
+        id: deployment
+        uses: actions/deploy-pages@v4
