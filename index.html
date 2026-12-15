@@ -2,6 +2,76 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101611"><title>Clé de Sax — Théorie & gammes</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap');:root{--bg:#101611;--panel:#19221b;--panel2:#202b22;--line:#303d31;--text:#f1f3eb;--muted:#a0ab9d;--lime:#c7f36b;--orange:#f2a66f;--radius:18px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#293922 0,transparent 30%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}button,select{font:inherit}button{cursor:pointer;color:inherit}.shell{max-width:1120px;margin:auto;padding:28px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px}.brand{display:flex;gap:12px;align-items:center}.logo{width:42px;height:42px;border-radius:13px;background:var(--lime);color:#182015;display:grid;place-items:center;font-size:22px;font-weight:800}.brand-name{font-weight:800;letter-spacing:-.04em;font-size:19px}.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}.streak{border:1px solid var(--line);background:#172018;border-radius:30px;padding:9px 14px;font-size:13px;color:var(--muted)}.streak b{color:var(--lime);margin-left:5px}.hero{padding:42px 0 30px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px}.eyebrow,.label{font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.14em;color:var(--lime)}h1{font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.055em;margin:12px 0}.hero p{margin:0;color:var(--muted);max-width:580px;line-height:1.6}.today{width:164px;background:var(--lime);color:#182015;border-radius:16px;padding:15px 17px;transform:rotate(2deg)}.today small{display:block;font:10px 'DM Mono',monospace;text-transform:uppercase;opacity:.7}.today strong{display:block;font-size:27px;margin-top:6px;letter-spacing:-.04em}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(290px,.85fr);gap:18px}.card{background:linear-gradient(145deg,#1b251d,#171e18);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.card h2{font-size:17px;margin:0}.label{color:var(--muted)}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 19px}.select-wrap{position:relative}.select-wrap:after{content:'⌄';position:absolute;right:13px;top:8px;color:var(--lime);pointer-events:none}select{appearance:none;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 34px 10px 12px;min-width:132px}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tab{background:transparent;border:1px solid var(--line);border-radius:9px;padding:9px 12px;color:var(--muted);font-size:13px}.tab.active{background:var(--lime);border-color:var(--lime);color:#182015;font-weight:700}.staff{border:1px solid var(--line);border-radius:14px;background:#131a14;padding:18px 16px 15px;overflow:hidden}.scale-title{display:flex;align-items:baseline;gap:9px;margin-bottom:14px}.scale-title strong{font-size:20px}.scale-title span{color:var(--muted);font-size:13px}.notes{display:flex;gap:7px;flex-wrap:wrap}.note{min-width:47px;flex:1;text-align:center;padding:11px 5px 9px;border-radius:10px;background:#263329;border:1px solid #354537;color:inherit;cursor:pointer;font:inherit}.note.selected{outline:2px solid var(--lime);outline-offset:1px}.degree-chip{background:transparent;border:1px solid #39483a;border-radius:6px;color:var(--lime);font:inherit;padding:3px 6px;margin:2px;cursor:pointer}.degree-chip.selected{background:var(--lime);color:#182015}.note:nth-child(odd){background:#303e2e;border-color:#48563a}.note b{font:16px 'DM Mono',monospace;display:block}.note small{font-size:9px;color:var(--muted);display:block;margin-top:5px}.formula{font:12px 'DM Mono',monospace;color:var(--lime);margin:14px 0 0}.degree-formula{font:11px 'DM Mono',monospace;color:var(--muted);margin:7px 0 0}.fingering-panel{margin-top:14px}.fingering-panel .card-head{margin-bottom:10px}.finger-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 14px}.finger-top p{margin:0;color:var(--lime);font-weight:700}.finger-layout{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:18px;align-items:center}.sax-diagram{width:100%;max-height:360px;background:#131a14;border:1px solid var(--line);border-radius:12px}.sax-body{fill:#66734b;stroke:#a8bd70;stroke-width:3}.sax-neck{fill:none;stroke:#a8bd70;stroke-width:10;stroke-linecap:round}.sax-key circle{fill:#202b22;stroke:#9aaa80;stroke-width:2}.sax-key text{fill:#c2cbbc;font:10px 'DM Mono',monospace;text-anchor:middle;dominant-baseline:middle}.sax-key.active circle{fill:var(--lime);stroke:#f1ffc9}.sax-key.active text{fill:#172117;font-weight:bold}.finger-details{color:var(--muted);font-size:12px;line-height:1.55}.finger-details strong{color:var(--text)}.finger-details p{margin:7px 0}.finger-note{color:var(--lime)!important;font-size:15px;font-weight:700}.finger-keys{font-family:'DM Mono',monospace;color:var(--text)}.finger-caveat{font-size:11px;color:var(--muted)}.scale-info{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#1c261e}.scale-info strong{display:block;color:var(--lime);font-size:13px;margin-bottom:6px}.scale-info p{margin:0;color:var(--muted);font-size:12px;line-height:1.55}.transposition{margin-top:14px;padding:12px 14px;background:#232c22;border-radius:11px;display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.5}.transposition b{color:var(--orange)}.side{display:flex;flex-direction:column;gap:18px}.quiz{background:var(--lime);color:#182015;border:0}.quiz .label{color:#314322}.quiz h2{font-size:20px}.question{font-size:17px;font-weight:700;line-height:1.4;margin:18px 0 14px;min-height:48px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:8px}.answer{border:1px solid #9dbd50;background:rgba(255,255,255,.25);border-radius:10px;padding:10px;font-weight:700;color:#1b2616;font-size:12px}.answer:hover{background:#e2ffad}.answer.correct{background:#305e32;color:white}.answer.wrong{background:#823b35;color:white}.feedback{font-size:12px;min-height:18px;margin:10px 0}.next{background:#172117;color:var(--lime);border:0;border-radius:9px;padding:10px 13px;font-weight:700;font-size:12px}.progress{font:11px 'DM Mono',monospace;margin-left:10px}.facts{padding:0}.facts-title{padding:20px 21px 13px}.fact{display:flex;gap:12px;padding:13px 20px;border-top:1px solid var(--line);font-size:12px;line-height:1.5;color:var(--muted)}.fact i{width:24px;height:24px;border-radius:8px;background:#283426;color:var(--lime);display:grid;place-items:center;font-style:normal;flex:none}.fact b{color:var(--text)}.footer{color:#687466;text-align:center;font:10px 'DM Mono',monospace;margin-top:22px}@media(max-width:760px){.finger-layout{grid-template-columns:1fr}.shell{padding:18px 15px 34px}.hero{padding:32px 0 22px;grid-template-columns:1fr}.today{display:none}.layout{grid-template-columns:1fr}.card{padding:18px}.brand-sub{font-size:9px}.note{min-width:42px}.controls{gap:7px}.tab{padding:8px 10px}}
+/* Palette de club : laiton patiné, vernis sombre et ivoire de partition. */
+:root{--bg:#17110e;--panel:#211813;--panel2:#302219;--line:#59422e;--text:#f0e2c6;--muted:#b5a184;--lime:#d6a64f;--orange:#e9a45f;--radius:5px}
+body{background:radial-gradient(ellipse at 50% -18%,#634321 0,transparent 52%),linear-gradient(180deg,#1c1511,#120e0c 72%);font-family:Georgia,'Times New Roman',serif;color:var(--text)}
+.shell{max-width:1180px;padding-top:24px}
+header{border-bottom:1px solid #81633b;padding-bottom:16px}
+.logo{border-radius:50%;background:#c88e38;color:#21170f;border:1px solid #efcc7b;box-shadow:0 0 0 4px #382719;font-family:Georgia,serif}
+.brand-name{font-family:Georgia,serif;text-transform:uppercase;letter-spacing:.13em;font-weight:600;font-size:16px}
+.brand-sub{font-family:'DM Mono',monospace;color:#c3a474;letter-spacing:.17em}
+.streak{border-radius:2px;border-color:#745737;background:#211813;color:#cbb28e;font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;font-size:10px}
+.streak b{color:#e4b85e}
+.hero{padding:48px 0 34px}
+.eyebrow,.label{color:#e1b45f;font-family:'DM Mono',monospace;letter-spacing:.2em}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.04em}
+h1 span{color:#e0b455!important;font-style:italic}
+.hero p{font-size:16px;color:#c5b393}
+.today{background:#b97831;border:1px solid #e4b75f;color:#20150e;border-radius:2px;transform:rotate(-2deg);box-shadow:4px 5px 0 #100c09}
+.today strong{font-family:Georgia,serif;font-weight:400}
+.layout{gap:20px}
+.card{background:linear-gradient(145deg,#281c15,#1b1410);border-color:#5a402a;border-radius:4px;box-shadow:0 8px 26px #09070666}
+.card-head{border-bottom:1px solid #493424;padding-bottom:12px;margin-bottom:16px}
+.card h2{font-family:Georgia,serif;font-size:20px;font-weight:400;letter-spacing:.01em}
+.controls{gap:8px}
+select,.tab{border-radius:2px;border-color:#735333;background:#241a14;color:#e3d1ae;font-family:'DM Mono',monospace;font-size:11px}
+.select-wrap:after{color:#e2b45a}
+.tab.active{background:#c08a3d;border-color:#e1b75f;color:#21160e}
+.staff{background:#18120f;border-color:#74563a;border-radius:3px;position:relative}
+.staff:before{content:'♬';position:absolute;right:14px;top:3px;color:#92703d;font-size:43px;opacity:.22;pointer-events:none}
+.scale-title strong{font:italic 24px Georgia,serif;color:#f0d7a4}
+.scale-title span{font-family:'DM Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.12em}
+.note,.note:nth-child(odd){background:#2c2017;border:1px solid #60452b;border-radius:2px}
+.note b{font:19px Georgia,serif;color:#edc46f}
+.note small{font-family:'DM Mono',monospace;letter-spacing:.05em}
+.note.selected{outline-color:#ecc66a}
+.degree-chip{border-radius:2px;border-color:#59432e;color:#d9b866}
+.degree-chip.selected{background:#c18c40;color:#21160e}
+.formula{color:#e6bb65;font-family:'DM Mono',monospace;letter-spacing:.04em}
+.degree-formula{line-height:2;color:#c6ae89}
+.scale-info{background:#241a13;border-color:#61452d;border-radius:3px}
+.scale-info strong{color:#e9bf6d;font-family:Georgia,serif;font-size:15px}
+.scale-info p,.transposition,.finger-details{color:#c6b393}
+.transposition{background:#251a13;border:1px solid #503b28;border-radius:3px}
+.transposition b{color:#e7ad62}
+.fingering-panel{box-shadow:none;background:#1f1712;border-color:#63472e;border-radius:3px}
+.sax-diagram{background:#17110e;border-color:#63472e;border-radius:3px}
+.sax-body{fill:#94652f;stroke:#e0b559}
+.sax-neck{stroke:#d9ad53}
+.sax-key circle{fill:#241911;stroke:#c49a51}
+.sax-key text{fill:#e2cfad}
+.sax-key.active circle{fill:#edbd58;stroke:#ffe8a6}
+.sax-key.active text{fill:#21160e}
+.finger-top p,.finger-note{color:#edc46f!important}
+.finger-keys{color:#f0e2c6}
+.quiz{background:#b57834;color:#21160e;border:1px solid #e3b85e;box-shadow:0 8px 26px #09070666}
+.quiz .card-head{border-color:#865b2e}
+.quiz h2{font-family:Georgia,serif;font-size:22px}
+.quiz .label{color:#493016}
+.question{font:italic 19px/1.35 Georgia,serif}
+.answer{background:#d09a4d;border:1px solid #865820;border-radius:2px;color:#281a0c;font:13px Georgia,serif;line-height:1.35;overflow-wrap:anywhere}
+.answer:hover{background:#e2bd76}
+.answer.correct{background:#38563e;color:#fff4d8}
+.answer.wrong{background:#793b2d;color:#fff0d6}
+.feedback{font-family:'DM Mono',monospace;font-size:11px}
+.next{background:#20150e;color:#e6bb65;border:1px solid #644323;border-radius:2px;font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.05em}
+.progress{font-family:'DM Mono',monospace}
+.facts{background:#1d1510}
+.fact{border-color:#463222;color:#c4ae8d}
+.fact i{background:#332317;color:#e2b65c;border:1px solid #654729;border-radius:50%;font-family:Georgia,serif}
+.fact b{color:#eed9b2}
+.footer{color:#927a5b;letter-spacing:.14em}
+@media(max-width:760px){.hero{padding:34px 0 25px}.card{padding:17px}.card-head{gap:8px}.label{font-size:9px}}
 </style></head><body><div class="shell">
 <header><div class="brand"><div class="logo">♬</div><div><div class="brand-name">clé de sax</div><div class="brand-sub">la théorie dans les doigts</div></div></div><div class="streak">☀ <span>Séance du jour</span><b>+1</b></div></header>
 <section class="hero"><div><div class="eyebrow">Ton atelier musical</div><h1>Les gammes, <span style="color:var(--lime)">ça se retient.</span></h1><p>Une tonalité à la fois. Observe les notes, comprends la formule, puis vérifie ce que tu as en tête.</p></div><div class="today"><small>À travailler</small><strong id="todayKey">Sol majeur</strong></div></section>
